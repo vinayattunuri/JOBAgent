@@ -1,0 +1,11 @@
+# Python dependencies
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+
+# For browser automation (form filling)
+browser-use>=0.1.0
+langchain-anthropic>=0.3.0
+playwright>=1.40.0
+sentence-transformers>=2.2.2
+torch>=1.12.0
+numpy>=1.23.0
